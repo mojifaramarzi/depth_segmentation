@@ -34,7 +34,7 @@ void callback(const sensor_msgs::msg::PointCloud2::SharedPtr msg)
     // VoxelGrid فقط برای سرعت segmentation
     pcl::VoxelGrid<pcl::PointXYZ> vg;
     vg.setInputCloud(cloud);
-    vg.setLeafSize(0.01f, 0.01f, 0.01f);
+    vg.setLeafSize(0.1f, 0.1f, 0.1f);
     vg.filter(*cloud_for_seg);
 
     // PassThrough فقط برای یافتن plane زمین
@@ -56,7 +56,7 @@ void callback(const sensor_msgs::msg::PointCloud2::SharedPtr msg)
     seg.setDistanceThreshold(0.03);
     seg.setMaxIterations(1000);
     seg.setAxis(Eigen::Vector3f(0.0f, 1.0f, 0.0f));
-    seg.setEpsAngle(15.0f * M_PI / 180.0f);
+    seg.setEpsAngle(35.0f * M_PI / 180.0f);
     seg.setInputCloud(cloud_roi);
     seg.segment(*inliers, *coeffs);
 
@@ -84,16 +84,60 @@ void callback(const sensor_msgs::msg::PointCloud2::SharedPtr msg)
         // فاصله نقطه از plane
         float dist = std::abs(a*pt.x + b*pt.y + c*pt.z + d) / norm;
 
-        if (dist < 0.05f)   // ۵ سانتی‌متر تلرانس
+        if (dist < 0.04f)   // ۵ سانتی‌متر تلرانس
             ground->points.push_back(pt);
         else
             obstacle->points.push_back(pt);
     }
 
+    // ---------- RANSAC on obstacle points----------
+	pcl::SACSegmentation<pcl::PointXYZ> seg2;
+	seg2.setOptimizeCoefficients(true);
+	seg2.setModelType(pcl::SACMODEL_PERPENDICULAR_PLANE);
+	seg2.setMethodType(pcl::SAC_RANSAC);
+	seg2.setMaxIterations(1000);
+	seg2.setDistanceThreshold(0.03);
+	seg2.setAxis(Eigen::Vector3f(0, 1, 0));
+	seg2.setEpsAngle(30.0 * M_PI / 180.0);
+	seg2.setInputCloud(obstacle);
+	
+	pcl::PointIndices::Ptr inliers_obs(new pcl::PointIndices);
+	pcl::ModelCoefficients::Ptr coef_obs(new pcl::ModelCoefficients);
+	seg2.segment(*inliers_obs, *coef_obs);
+
+	pcl::PointCloud<pcl::PointXYZ>::Ptr ground_in_obstacle(new pcl::PointCloud<pcl::PointXYZ>);
+	pcl::PointCloud<pcl::PointXYZ>::Ptr true_obstacle(new pcl::PointCloud<pcl::PointXYZ>);
+
+	if(!inliers_obs->indices.empty())
+	{
+    		pcl::ExtractIndices<pcl::PointXYZ> extract2;
+    		extract2.setInputCloud(obstacle);
+    		extract2.setIndices(inliers_obs);
+		RCLCPP_INFO(this->get_logger(), "amount inliers: %zu", inliers_obs->indices.size());
+  
+    		extract2.setNegative(false);
+    		extract2.filter(*ground_in_obstacle);
+
+   
+    		extract2.setNegative(true);
+    		extract2.filter(*true_obstacle);
+	}
+	else
+	{
+   
+    		*true_obstacle = *obstacle;
+	}	
+
+//
+	*ground += *ground_in_obstacle; 
+
+
+
+
     // ── ۵. Publish ─────────────────────────────────────────────
     sensor_msgs::msg::PointCloud2 ground_msg, obstacle_msg;
     pcl::toROSMsg(*ground, ground_msg);
-    pcl::toROSMsg(*obstacle, obstacle_msg);
+    pcl::toROSMsg(*true_obstacle, obstacle_msg);
 
     ground_msg.header   = msg->header;
     obstacle_msg.header = msg->header;
