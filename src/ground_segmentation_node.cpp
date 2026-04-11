@@ -20,10 +20,10 @@ public:
         this->declare_parameter("non_ground_topic", "/non_ground_points");
         
         // پارامترهای الگوریتم
-        this->declare_parameter("cloth_resolution", 0.5);      // اندازه ذرات پارچه (بستگی به دانسیته ابر نقاط دارد)
+        this->declare_parameter("cloth_resolution", 0.1);      // اندازه ذرات پارچه (بستگی به دانسیته ابر نقاط دارد)
         this->declare_parameter("rigidness", 3);               // سختی پارچه (1: سست، 3: سفت)
         this->declare_parameter("time_step", 0.65);            // گام زمانی شبیه‌سازی
-      //  this->declare_parameter("height_threshold", 0.3);      // آستانه ارتفاع برای تشخیص زمین
+        //this->declare_parameter("height_threshold", 0.3);      // آستانه ارتفاع برای تشخیص زمین
         this->declare_parameter("iterations", 500);            // تعداد تکرار شبیه‌سازی
         this->declare_parameter("use_voxel_filter", true);
         this->declare_parameter("voxel_size", 0.05);           // سایز ووکسل برای کاهش نقاط
@@ -75,7 +75,7 @@ private:
         csf_points.reserve(cloud_filtered->size());
         
         for (const auto& p : cloud_filtered->points) {
-            csf_points.push_back(csf::Point(p.x, p.y, p.z));
+            csf_points.push_back(csf::Point(p.x, p.z, -p.y));
         }
 
         // 4. اجرای CSF
@@ -95,7 +95,15 @@ private:
         // اجرای فیلتر
         // این تابع اندیس نقاط زمین و غیر زمین را برمی‌گرداند
         csf.do_filtering(ground_indices, non_ground_indices, true);
+        RCLCPP_INFO(this->get_logger(), 
+            "Input: %zu | After CSF -> Ground: %zu | Non-ground: %zu",
+            csf_points.size(), ground_indices.size(), non_ground_indices.size());
 
+            // اگر ground_indices خالی بود، مشکل پارامترهاست
+        if (ground_indices.empty()) {
+            RCLCPP_WARN(this->get_logger(), "No ground points found! Check coordinate frame or parameters.");
+        return;
+        }
         // 5. ساخت ابر نقاط خروجی
         pcl::PointCloud<pcl::PointXYZ>::Ptr ground_cloud(new pcl::PointCloud<pcl::PointXYZ>);
         pcl::PointCloud<pcl::PointXYZ>::Ptr non_ground_cloud(new pcl::PointCloud<pcl::PointXYZ>);
