@@ -1,119 +1,141 @@
 #include <rclcpp/rclcpp.hpp>
 #include <sensor_msgs/msg/point_cloud2.hpp>
+#include <pcl_conversions/pcl_conversions.h>
 #include <pcl/point_cloud.h>
 #include <pcl/point_types.h>
-#include <pcl/segmentation/sac_segmentation.h>
-#include <pcl/filters/extract_indices.h>
-#include <pcl/filters/passthrough.h>
 #include <pcl/filters/voxel_grid.h>
-#include <pcl_conversions/pcl_conversions.h>
+#include <vector>
 
-class GroundSegNode : public rclcpp::Node
+// هدر کتابخانه CSF (باید در پوشه libs باشد)
+#include "CSF.h"
+
+class CSFGroundSegmentationNode : public rclcpp::Node
 {
 public:
-    GroundSegNode() : Node("ground_seg")
+    CSFGroundSegmentationNode() : Node("csf_ground_segmentation_node")
     {
-        sub_ = this->create_subscription<sensor_msgs::msg::PointCloud2>(
-            "/camera/camera/depth/color/points", 10,
-            std::bind(&GroundSegNode::callback, this, std::placeholders::_1));
+        // پارامترهای CSF
+        this->declare_parameter("input_topic", "/camera/depth/color/points");
+        this->declare_parameter("ground_topic", "/ground_points");
+        this->declare_parameter("non_ground_topic", "/non_ground_points");
+        
+        // پارامترهای الگوریتم
+        this->declare_parameter("cloth_resolution", 0.5);      // اندازه ذرات پارچه (بستگی به دانسیته ابر نقاط دارد)
+        this->declare_parameter("rigidness", 3);               // سختی پارچه (1: سست، 3: سفت)
+        this->declare_parameter("time_step", 0.65);            // گام زمانی شبیه‌سازی
+      //  this->declare_parameter("height_threshold", 0.3);      // آستانه ارتفاع برای تشخیص زمین
+        this->declare_parameter("iterations", 500);            // تعداد تکرار شبیه‌سازی
+        this->declare_parameter("use_voxel_filter", true);
+        this->declare_parameter("voxel_size", 0.05);           // سایز ووکسل برای کاهش نقاط
 
-        pub_ground_   = this->create_publisher<sensor_msgs::msg::PointCloud2>("/ground", 10);
-        pub_obstacle_ = this->create_publisher<sensor_msgs::msg::PointCloud2>("/obstacle", 10);
+        std::string input_topic = this->get_parameter("input_topic").as_string();
+        
+        subscription_ = this->create_subscription<sensor_msgs::msg::PointCloud2>(
+            input_topic, 10, std::bind(&CSFGroundSegmentationNode::cloud_callback, this, std::placeholders::_1));
+
+        ground_pub_ = this->create_publisher<sensor_msgs::msg::PointCloud2>("ground_points", 10);
+        non_ground_pub_ = this->create_publisher<sensor_msgs::msg::PointCloud2>("non_ground_points", 10);
+
+        RCLCPP_INFO(this->get_logger(), "CSF Ground Segmentation Node Started.");
     }
 
 private:
-void callback(const sensor_msgs::msg::PointCloud2::SharedPtr msg)
-{
-    pcl::PointCloud<pcl::PointXYZ>::Ptr cloud(new pcl::PointCloud<pcl::PointXYZ>);
-    pcl::fromROSMsg(*msg, *cloud);
-    if (cloud->empty()) return;
-
-    // ── ۱. فقط برای پیدا کردن ground از فیلتر استفاده می‌کنیم ──
-    pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_for_seg(new pcl::PointCloud<pcl::PointXYZ>);
-    
-    // VoxelGrid فقط برای سرعت segmentation
-    pcl::VoxelGrid<pcl::PointXYZ> vg;
-    vg.setInputCloud(cloud);
-    vg.setLeafSize(0.01f, 0.01f, 0.01f);
-    vg.filter(*cloud_for_seg);
-
-    // PassThrough فقط برای یافتن plane زمین
-    pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_roi(new pcl::PointCloud<pcl::PointXYZ>);
-    pcl::PassThrough<pcl::PointXYZ> pass;
-    pass.setInputCloud(cloud_for_seg);
-    pass.setFilterFieldName("z");
-    pass.setFilterLimits(0.1, 3.0);
-    pass.filter(*cloud_roi);
-
-    // ── ۲. RANSAC روی cloud_roi برای یافتن plane ──────────────
-    pcl::SACSegmentation<pcl::PointXYZ> seg;
-    pcl::PointIndices::Ptr inliers(new pcl::PointIndices);
-    pcl::ModelCoefficients::Ptr coeffs(new pcl::ModelCoefficients);
-
-    seg.setOptimizeCoefficients(true);
-    seg.setModelType(pcl::SACMODEL_PERPENDICULAR_PLANE);
-    seg.setMethodType(pcl::SAC_RANSAC);
-    seg.setDistanceThreshold(0.03);
-    seg.setMaxIterations(1000);
-    seg.setAxis(Eigen::Vector3f(0.0f, 1.0f, 0.0f));
-    seg.setEpsAngle(15.0f * M_PI / 180.0f);
-    seg.setInputCloud(cloud_roi);
-    seg.segment(*inliers, *coeffs);
-
-    if (inliers->indices.empty() || coeffs->values.size() < 4) {
-        RCLCPP_WARN(this->get_logger(), "Ground not found!");
-        return;
-    }
-
-    // ── ۳. معادله plane: ax + by + cz + d = 0 ─────────────────
-    float a = coeffs->values[0];
-    float b = coeffs->values[1];
-    float c = coeffs->values[2];
-    float d = coeffs->values[3];
-    float norm = std::sqrt(a*a + b*b + c*c);
-
-    // ── ۴. روی cloud کامل اعمال کن ────────────────────────────
-    pcl::PointCloud<pcl::PointXYZ>::Ptr ground(new pcl::PointCloud<pcl::PointXYZ>);
-    pcl::PointCloud<pcl::PointXYZ>::Ptr obstacle(new pcl::PointCloud<pcl::PointXYZ>);
-
-    for (const auto& pt : cloud->points)
+    void cloud_callback(const sensor_msgs::msg::PointCloud2::SharedPtr msg)
     {
-        if (!std::isfinite(pt.x) || !std::isfinite(pt.y) || !std::isfinite(pt.z))
-            continue;
+        // 1. تبدیل به PCL
+        pcl::PointCloud<pcl::PointXYZ>::Ptr cloud(new pcl::PointCloud<pcl::PointXYZ>);
+        pcl::fromROSMsg(*msg, *cloud);
 
-        // فاصله نقطه از plane
-        float dist = std::abs(a*pt.x + b*pt.y + c*pt.z + d) / norm;
+        // حذف NaNs
+        std::vector<int> indices;
+        pcl::removeNaNFromPointCloud(*cloud, *cloud, indices);
 
-        if (dist < 0.05f)   // ۵ سانتی‌متر تلرانس
-            ground->points.push_back(pt);
-        else
-            obstacle->points.push_back(pt);
+        if (cloud->empty()) return;
+
+        // 2. کاهش تعداد نقاط (Voxel Grid) - برای دوربین‌های عمق‌سنج بسیار توصیه می‌شود
+        pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_filtered(new pcl::PointCloud<pcl::PointXYZ>);
+        if (this->get_parameter("use_voxel_filter").as_bool()) {
+            pcl::VoxelGrid<pcl::PointXYZ> voxel_filter;
+            voxel_filter.setInputCloud(cloud);
+            voxel_filter.setLeafSize(
+                this->get_parameter("voxel_size").as_double(),
+                this->get_parameter("voxel_size").as_double(),
+                this->get_parameter("voxel_size").as_double()
+            );
+            voxel_filter.filter(*cloud_filtered);
+        } else {
+            cloud_filtered = cloud;
+        }
+
+        // 3. آماده‌سازی داده‌ها برای CSF
+        // CSF انتظار دارد نقاط را به صورت لیست دریافت کند
+        // نکته: اگر دوربین شما فریم Optical دارد (Z جلو، Y پایین، X راست)، 
+        // باید نقاط را بچرخانید تا Z بالا باشد. در اینجا فرض می‌کنیم نقاط درست هستند.
+        std::vector<csf::Point> csf_points;
+        csf_points.reserve(cloud_filtered->size());
+        
+        for (const auto& p : cloud_filtered->points) {
+            csf_points.push_back(csf::Point(p.x, p.y, p.z));
+        }
+
+        // 4. اجرای CSF
+        CSF csf;
+        csf.setPointCloud(csf_points);
+        
+        // تنظیم پارامترها
+        csf.params.bSloopSmooth = false; // معمولا برای دوربین‌های رباتیک false بهتر است
+        csf.params.cloth_resolution = this->get_parameter("cloth_resolution").as_double();
+        csf.params.rigidness = this->get_parameter("rigidness").as_int();
+        csf.params.time_step = this->get_parameter("time_step").as_double();
+        //csf.params.height_threshold = this->get_parameter("height_threshold").as_double();
+        csf.params.interations = this->get_parameter("iterations").as_int(); // توجه: در سورس کد اصلی ممکن است iterations باشد
+
+        std::vector<int> ground_indices, non_ground_indices;
+        
+        // اجرای فیلتر
+        // این تابع اندیس نقاط زمین و غیر زمین را برمی‌گرداند
+        csf.do_filtering(ground_indices, non_ground_indices, true);
+
+        // 5. ساخت ابر نقاط خروجی
+        pcl::PointCloud<pcl::PointXYZ>::Ptr ground_cloud(new pcl::PointCloud<pcl::PointXYZ>);
+        pcl::PointCloud<pcl::PointXYZ>::Ptr non_ground_cloud(new pcl::PointCloud<pcl::PointXYZ>);
+
+        // استخراج نقاط زمین
+        ground_cloud->reserve(ground_indices.size());
+        for (int idx : ground_indices) {
+            ground_cloud->push_back(cloud_filtered->points[idx]);
+        }
+
+        // استخراج نقاط غیر زمین (موانع)
+        non_ground_cloud->reserve(non_ground_indices.size());
+        for (int idx : non_ground_indices) {
+            non_ground_cloud->push_back(cloud_filtered->points[idx]);
+        }
+
+        // 6. انتشار پیام‌ها
+        sensor_msgs::msg::PointCloud2 ground_msg, non_ground_msg;
+        
+        pcl::toROSMsg(*ground_cloud, ground_msg);
+        ground_msg.header = msg->header;
+        ground_pub_->publish(ground_msg);
+
+        pcl::toROSMsg(*non_ground_cloud, non_ground_msg);
+        non_ground_msg.header = msg->header;
+        non_ground_pub_->publish(non_ground_msg);
+
+        RCLCPP_INFO(this->get_logger(), "Points: %zu | Ground: %zu | Obstacles: %zu", 
+                    cloud_filtered->size(), ground_indices.size(), non_ground_indices.size());
     }
 
-    // ── ۵. Publish ─────────────────────────────────────────────
-    sensor_msgs::msg::PointCloud2 ground_msg, obstacle_msg;
-    pcl::toROSMsg(*ground, ground_msg);
-    pcl::toROSMsg(*obstacle, obstacle_msg);
-
-    ground_msg.header   = msg->header;
-    obstacle_msg.header = msg->header;
-
-    pub_ground_->publish(ground_msg);
-    pub_obstacle_->publish(obstacle_msg);
-
-    RCLCPP_INFO(this->get_logger(), "Ground: %zu | Obstacle: %zu",
-                ground->size(), obstacle->size());
-}
-
-    rclcpp::Subscription<sensor_msgs::msg::PointCloud2>::SharedPtr sub_;
-    rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr pub_ground_;
-    rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr pub_obstacle_;
+    rclcpp::Subscription<sensor_msgs::msg::PointCloud2>::SharedPtr subscription_;
+    rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr ground_pub_;
+    rclcpp::Publisher<sensor_msgs::msg::PointCloud2>::SharedPtr non_ground_pub_;
 };
 
-int main(int argc, char **argv)
+int main(int argc, char *argv[])
 {
     rclcpp::init(argc, argv);
-    rclcpp::spin(std::make_shared<GroundSegNode>());
+    rclcpp::spin(std::make_shared<CSFGroundSegmentationNode>());
     rclcpp::shutdown();
     return 0;
 }
