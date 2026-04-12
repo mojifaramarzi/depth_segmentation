@@ -21,7 +21,7 @@ public:
         this->declare_parameter("non_ground_topic", "/non_ground_points");
         
         // پارامترهای الگوریتم
-        this->declare_parameter("cloth_resolution", 0.5);      // اندازه ذرات پارچه (بستگی به دانسیته ابر نقاط دارد)
+        this->declare_parameter("cloth_resolution", 0.3);      // اندازه ذرات پارچه (بستگی به دانسیته ابر نقاط دارد)
         this->declare_parameter("rigidness", 3);               // سختی پارچه (1: سست، 3: سفت)
         this->declare_parameter("time_step", 0.65);            // گام زمانی شبیه‌سازی
         //this->declare_parameter("height_threshold", 0.3);      // آستانه ارتفاع برای تشخیص زمین
@@ -79,8 +79,8 @@ private:
         pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_range(new pcl::PointCloud<pcl::PointXYZ>);    
         pcl::PassThrough<pcl::PointXYZ> pass;
         pass.setInputCloud(cloud_filtered);
-        pass.setFilterFieldName("z");
-        pass.setFilterLimits(0.1, 6.0);  // فقط نقاط بین 10cm تا 6 متر
+        pass.setFilterFieldName("y");
+        pass.setFilterLimits(-0.1, 6.0);  // فقط نقاط بین 10cm تا 6 متر
         pass.filter(*cloud_range);
         cloud_filtered = cloud_range;
 
