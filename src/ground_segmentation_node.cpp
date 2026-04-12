@@ -21,13 +21,13 @@ public:
         this->declare_parameter("non_ground_topic", "/non_ground_points");
         
         // پارامترهای الگوریتم
-        this->declare_parameter("cloth_resolution", 0.1);      // اندازه ذرات پارچه (بستگی به دانسیته ابر نقاط دارد)
+        this->declare_parameter("cloth_resolution", 0.5);      // اندازه ذرات پارچه (بستگی به دانسیته ابر نقاط دارد)
         this->declare_parameter("rigidness", 3);               // سختی پارچه (1: سست، 3: سفت)
         this->declare_parameter("time_step", 0.65);            // گام زمانی شبیه‌سازی
         //this->declare_parameter("height_threshold", 0.3);      // آستانه ارتفاع برای تشخیص زمین
         this->declare_parameter("iterations", 500);            // تعداد تکرار شبیه‌سازی
         this->declare_parameter("use_voxel_filter", true);
-        this->declare_parameter("voxel_size", 0.15);           // سایز ووکسل برای کاهش نقاط
+        this->declare_parameter("voxel_size", 0.05);           // سایز ووکسل برای کاهش نقاط
 
         std::string input_topic = this->get_parameter("input_topic").as_string();
         
