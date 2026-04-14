@@ -127,7 +127,7 @@ private:
         std::vector<csf::Point> csf_points;
         csf_points.reserve(cloud_filtered->size());
         for (const auto& p : cloud_filtered->points)
-            csf_points.push_back(csf::Point(p.x, -p.y, p.z));
+            csf_points.push_back(csf::Point(p.x, p.z, -p.y));
 
         CSF csf;
         csf.setPointCloud(csf_points);
