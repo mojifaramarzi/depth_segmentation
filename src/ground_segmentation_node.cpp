@@ -111,7 +111,7 @@ private:
         pcl::PointCloud<pcl::PointXYZ>::Ptr cloud_range(new pcl::PointCloud<pcl::PointXYZ>);
         pcl::PassThrough<pcl::PointXYZ> pass;
         pass.setInputCloud(cloud_filtered);
-        pass.setFilterFieldName("y");
+        pass.setFilterFieldName("z");
         pass.setFilterLimits(-1.0, 6.0);
         pass.filter(*cloud_range);
         cloud_filtered = cloud_range;
