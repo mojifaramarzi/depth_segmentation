@@ -19,6 +19,10 @@ find_package(pcl_conversions    REQUIRED)
 find_package(pcl_ros            REQUIRED)
 find_package(PCL                REQUIRED COMPONENTS common filters segmentation)
 
+# ── CSF ──────────────────────────────────────────────────────────────────────
+find_library(CSF_LIBRARY NAMES CSF PATHS /usr/local/lib REQUIRED)
+find_path(CSF_INCLUDE_DIR NAMES CSF.h PATHS /usr/local/include REQUIRED)
+
 # ── Executable ───────────────────────────────────────────────────────────────
 add_executable(ground_segmentation_node
   src/ground_segmentation_node.cpp
@@ -28,10 +32,12 @@ target_include_directories(ground_segmentation_node PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
   $<INSTALL_INTERFACE:include>
   ${PCL_INCLUDE_DIRS}
+  ${CSF_INCLUDE_DIR}
 )
 
 target_link_libraries(ground_segmentation_node
   ${PCL_LIBRARIES}
+  ${CSF_LIBRARY}
 )
 
 ament_target_dependencies(ground_segmentation_node
