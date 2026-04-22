@@ -1,0 +1,26 @@
+[0.013s] Invoking command in '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam -- -j16 -l16
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target ground_segmentation_node[0m
+[0.115s] [ 50%] [32mBuilding CXX object CMakeFiles/ground_segmentation_node.dir/src/ground_segmentation_node.cpp.o[0m
+[9.877s] [100%] [32m[1mLinking CXX executable ground_segmentation_node[0m
+[11.413s] [100%] Built target ground_segmentation_node
+[11.426s] Invoked command in '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam -- -j16 -l16
+[11.437s] Invoking command in '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam
+[11.444s] -- Install configuration: ""
+[11.445s] -- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/lib/segmentation_cam/ground_segmentation_node
+[11.450s] -- Set runtime path of "/home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/lib/segmentation_cam/ground_segmentation_node" to ""
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/package_run_dependencies/segmentation_cam
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/parent_prefix_path/segmentation_cam
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/ament_prefix_path.sh
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/ament_prefix_path.dsv
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/path.sh
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/path.dsv
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.bash
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.sh
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.zsh
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.dsv
+[11.451s] -- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/package.dsv
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/packages/segmentation_cam
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/cmake/segmentation_camConfig.cmake
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/cmake/segmentation_camConfig-version.cmake
+[11.451s] -- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/package.xml
+[11.454s] Invoked command in '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam

@@ -1,0 +1,19 @@
+[35m[1mConsolidate compiler generated dependencies of target ground_segmentation_node[0m
+[100%] Built target ground_segmentation_node
+-- Install configuration: ""
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/lib/segmentation_cam/ground_segmentation_node
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/package_run_dependencies/segmentation_cam
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/parent_prefix_path/segmentation_cam
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/ament_prefix_path.sh
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/path.sh
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/path.dsv
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.bash
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.sh
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.zsh
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.dsv
+-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/package.dsv
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/packages/segmentation_cam
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/cmake/segmentation_camConfig.cmake
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/cmake/segmentation_camConfig-version.cmake
+-- Up-to-date: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/package.xml

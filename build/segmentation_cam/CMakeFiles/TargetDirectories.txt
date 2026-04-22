@@ -1,0 +1,10 @@
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/uninstall.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/segmentation_cam_uninstall.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/ground_segmentation_node.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/test.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/edit_cache.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/rebuild_cache.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/list_install_components.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/install.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/install/local.dir
+/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam/CMakeFiles/install/strip.dir

@@ -1,0 +1,12 @@
+[35m[1mConsolidate compiler generated dependencies of target ground_segmentation_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ground_segmentation_node.dir/src/ground_segmentation_node.cpp.o[0m
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:[m[K In member function ‘[01m[Kvoid CSFGroundSegmentationNode::cloud_callback(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:444:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kelse[m[K’ without a previous ‘[01m[Kif[m[K’
+  444 |         } [01;31m[Kelse[m[K {
+      |           [01;31m[K^~~~[m[K
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:408:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Keps_deg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  408 |         double [01;35m[Keps_deg[m[K     = this->get_parameter("ransac_eps_angle_deg").as_double();
+      |                [01;35m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ground_segmentation_node.dir/build.make:76: CMakeFiles/ground_segmentation_node.dir/src/ground_segmentation_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ground_segmentation_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

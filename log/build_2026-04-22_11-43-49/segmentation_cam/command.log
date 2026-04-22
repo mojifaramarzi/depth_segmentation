@@ -1,0 +1,2 @@
+Invoking command in '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam -- -j16 -l16
+Invoked command in '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam -- -j16 -l16

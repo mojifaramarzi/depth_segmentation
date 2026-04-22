@@ -1,0 +1,354 @@
+[0.000000] (-) TimerEvent: {}
+[0.000404] (segmentation_cam) JobQueued: {'identifier': 'segmentation_cam', 'dependencies': OrderedDict()}
+[0.000458] (segmentation_cam) JobStarted: {'identifier': 'segmentation_cam'}
+[0.013929] (segmentation_cam) JobProgress: {'identifier': 'segmentation_cam', 'progress': 'cmake'}
+[0.014577] (segmentation_cam) Command: {'cmd': ['/usr/bin/cmake', '/home/mojtaba/ros2_ws/src/segmentation_cam', '-DCMAKE_INSTALL_PREFIX=/home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam'], 'cwd': '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mojtaba'), ('LC_TIME', 'de_DE.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/mojtaba/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/233/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/opt/onnxruntime/lib:/home/mojtaba/ros2_ws/install/range_data_processing/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/opt/onnxruntime/lib:/home/mojtaba/ros2_ws/install/range_data_processing/lib:'), ('HOME', '/home/mojtaba'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/mojtaba/ros2_ws/src'), ('TERM_PROGRAM_VERSION', '1.115.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/233/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/mojtaba/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/233/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'de_DE.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/233/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1545'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/mojtaba/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'mojtaba'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'mojtaba'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/mojtaba/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mojtaba-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR:@/tmp/.ICE-unix/1514,unix/mojtaba-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR:/tmp/.ICE-unix/1514'), ('GTK_EXE_PREFIX', '/snap/code/233/usr'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'de_DE.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/84544312_c294_42ec_a31b_e8a9d348ffc8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/233/usr/lib/locale'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'de_DE.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/mojtaba/snap/code/233/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c005b870fd.sock'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/mojtaba/snap/code/233/.local/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '110'), ('AMENT_PREFIX_PATH', '/home/mojtaba/ros2_ws/install/segmentation_cam:/home/mojtaba/ros2_ws/install/oop:/home/mojtaba/ros2_ws/install/CSF_RANSAC:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'de_DE.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'de_DE.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'de_DE.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/home/mojtaba/snap/code/233/.local/share:/home/mojtaba/snap/code/233:/snap/code/233/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'de_DE.UTF-8'), ('LC_PAPER', 'de_DE.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mojtaba/ros2_ws/install/segmentation_cam:/home/mojtaba/ros2_ws/install/oop:/home/mojtaba/ros2_ws/install/CSF_RANSAC:/opt/ros/humble')]), 'shell': False}
+[0.099346] (-) TimerEvent: {}
+[0.171071] (segmentation_cam) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199435] (-) TimerEvent: {}
+[0.264972] (segmentation_cam) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.274762] (segmentation_cam) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299550] (-) TimerEvent: {}
+[0.351446] (segmentation_cam) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.356768] (segmentation_cam) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.357253] (segmentation_cam) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.357887] (segmentation_cam) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.361222] (segmentation_cam) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.399686] (-) TimerEvent: {}
+[0.443234] (segmentation_cam) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.449303] (segmentation_cam) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.449560] (segmentation_cam) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.449828] (segmentation_cam) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.458553] (segmentation_cam) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.499819] (-) TimerEvent: {}
+[0.600146] (-) TimerEvent: {}
+[0.700455] (-) TimerEvent: {}
+[0.781746] (segmentation_cam) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.800569] (-) TimerEvent: {}
+[0.887751] (segmentation_cam) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.900685] (-) TimerEvent: {}
+[0.941990] (segmentation_cam) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.948808] (segmentation_cam) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.958560] (segmentation_cam) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.972501] (segmentation_cam) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.990164] (segmentation_cam) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.000829] (-) TimerEvent: {}
+[1.040487] (segmentation_cam) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.043625] (segmentation_cam) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.100941] (-) TimerEvent: {}
+[1.153578] (segmentation_cam) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.181537] (segmentation_cam) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.201071] (-) TimerEvent: {}
+[1.225636] (segmentation_cam) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.237516] (segmentation_cam) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.301175] (-) TimerEvent: {}
+[1.315316] (segmentation_cam) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.316103] (segmentation_cam) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.396792] (segmentation_cam) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.397633] (segmentation_cam) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.401271] (-) TimerEvent: {}
+[1.452984] (segmentation_cam) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.499055] (segmentation_cam) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[1.501373] (-) TimerEvent: {}
+[1.517511] (segmentation_cam) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[1.560846] (segmentation_cam) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[1.560993] (segmentation_cam) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[1.589110] (segmentation_cam) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization \n'}
+[1.601534] (-) TimerEvent: {}
+[1.605991] (segmentation_cam) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[1.622330] (segmentation_cam) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[1.668535] (segmentation_cam) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[1.668761] (segmentation_cam) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[1.700488] (segmentation_cam) StdoutLine: {'line': b'-- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  \n'}
+[1.701598] (-) TimerEvent: {}
+[1.707786] (segmentation_cam) StdoutLine: {'line': b'-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX \n'}
+[1.801774] (-) TimerEvent: {}
+[1.864760] (segmentation_cam) StdoutLine: {'line': b'-- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") \n'}
+[1.864933] (segmentation_cam) StdoutLine: {'line': b'-- Found MPI: TRUE (found version "3.1") found components: C \n'}
+[1.867156] (segmentation_cam) StdoutLine: {'line': b'-- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") \n'}
+[1.875675] (segmentation_cam) StdoutLine: {'line': b'-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") \n'}
+[1.892168] (segmentation_cam) StdoutLine: {'line': b'-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") \n'}
+[1.901928] (-) TimerEvent: {}
+[1.911338] (segmentation_cam) StdoutLine: {'line': b'-- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") \n'}
+[2.002058] (-) TimerEvent: {}
+[2.011980] (segmentation_cam) StdoutLine: {'line': b'-- Found X11: /usr/include   \n'}
+[2.012366] (segmentation_cam) StdoutLine: {'line': b'-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so\n'}
+[2.094536] (segmentation_cam) StdoutLine: {'line': b'-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found\n'}
+[2.094900] (segmentation_cam) StdoutLine: {'line': b'-- Looking for gethostbyname\n'}
+[2.102136] (-) TimerEvent: {}
+[2.172711] (segmentation_cam) StdoutLine: {'line': b'-- Looking for gethostbyname - found\n'}
+[2.172939] (segmentation_cam) StdoutLine: {'line': b'-- Looking for connect\n'}
+[2.202264] (-) TimerEvent: {}
+[2.244859] (segmentation_cam) StdoutLine: {'line': b'-- Looking for connect - found\n'}
+[2.245144] (segmentation_cam) StdoutLine: {'line': b'-- Looking for remove\n'}
+[2.302405] (-) TimerEvent: {}
+[2.316478] (segmentation_cam) StdoutLine: {'line': b'-- Looking for remove - found\n'}
+[2.316805] (segmentation_cam) StdoutLine: {'line': b'-- Looking for shmat\n'}
+[2.390820] (segmentation_cam) StdoutLine: {'line': b'-- Looking for shmat - found\n'}
+[2.391103] (segmentation_cam) StdoutLine: {'line': b'-- Looking for IceConnectionNumber in ICE\n'}
+[2.402520] (-) TimerEvent: {}
+[2.467619] (segmentation_cam) StdoutLine: {'line': b'-- Looking for IceConnectionNumber in ICE - found\n'}
+[2.502659] (-) TimerEvent: {}
+[2.558351] (segmentation_cam) StdoutLine: {'line': b'-- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") \n'}
+[2.559947] (segmentation_cam) StdoutLine: {'line': b'-- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  \n'}
+[2.562555] (segmentation_cam) StdoutLine: {'line': b'-- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") \n'}
+[2.564638] (segmentation_cam) StdoutLine: {'line': b'-- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") \n'}
+[2.591142] (segmentation_cam) StdoutLine: {'line': b'-- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") \n'}
+[2.597926] (segmentation_cam) StdoutLine: {'line': b'-- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  \n'}
+[2.601154] (segmentation_cam) StdoutLine: {'line': b'-- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") \n'}
+[2.602724] (-) TimerEvent: {}
+[2.606098] (segmentation_cam) StdoutLine: {'line': b'-- Found utf8cpp: /usr/include/utf8cpp  \n'}
+[2.702869] (-) TimerEvent: {}
+[2.703225] (segmentation_cam) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[2.722162] (segmentation_cam) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[2.765433] (segmentation_cam) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[2.766355] (segmentation_cam) StdoutLine: {'line': b'-- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") \n'}
+[2.766521] (segmentation_cam) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.802970] (-) TimerEvent: {}
+[2.837068] (segmentation_cam) StdoutLine: {'line': b'-- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") \n'}
+[2.837379] (segmentation_cam) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.837489] (segmentation_cam) StderrLine: {'line': b'\x1b[0m** WARNING ** io features related to pcap will be disabled\x1b[0m\n'}
+[2.903153] (-) TimerEvent: {}
+[2.971782] (segmentation_cam) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[2.979326] (segmentation_cam) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.986595] (segmentation_cam) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[3.003287] (-) TimerEvent: {}
+[3.103699] (-) TimerEvent: {}
+[3.110750] (segmentation_cam) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[3.203827] (-) TimerEvent: {}
+[3.236609] (segmentation_cam) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[3.303969] (-) TimerEvent: {}
+[3.356699] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_COMMON\n'}
+[3.357542] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[3.357658] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_KDTREE\n'}
+[3.358232] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[3.358359] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_OCTREE\n'}
+[3.358898] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[3.359073] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_SEARCH\n'}
+[3.359600] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[3.359694] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_SAMPLE_CONSENSUS\n'}
+[3.360344] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[3.360456] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_FILTERS\n'}
+[3.360982] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[3.361163] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_2D\n'}
+[3.361338] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[3.361442] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_GEOMETRY\n'}
+[3.361598] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[3.361672] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_IO\n'}
+[3.362200] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[3.362348] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_FEATURES\n'}
+[3.362876] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[3.363015] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_ML\n'}
+[3.363547] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[3.363644] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_SEGMENTATION\n'}
+[3.364232] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[3.364449] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_VISUALIZATION\n'}
+[3.364956] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[3.365116] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_SURFACE\n'}
+[3.365704] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[3.365805] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_REGISTRATION\n'}
+[3.366451] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[3.366598] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_KEYPOINTS\n'}
+[3.367269] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[3.367411] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_TRACKING\n'}
+[3.367953] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[3.368257] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_RECOGNITION\n'}
+[3.368798] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[3.368991] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_STEREO\n'}
+[3.369538] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[3.369646] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_APPS\n'}
+[3.370158] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[3.370568] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_IN_HAND_SCANNER\n'}
+[3.370743] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[3.370846] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_MODELER\n'}
+[3.370978] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[3.371183] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_POINT_CLOUD_EDITOR\n'}
+[3.371326] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[3.371487] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_OUTOFCORE\n'}
+[3.371909] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[3.372028] (segmentation_cam) StdoutLine: {'line': b'-- looking for PCL_PEOPLE\n'}
+[3.372589] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[3.373224] (segmentation_cam) StdoutLine: {'line': b'-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  \n'}
+[3.375556] (segmentation_cam) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[3.402249] (segmentation_cam) StdoutLine: {'line': b'-- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)\n'}
+[3.404046] (-) TimerEvent: {}
+[3.444879] (segmentation_cam) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[3.446133] (segmentation_cam) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[3.446206] (segmentation_cam) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.504118] (-) TimerEvent: {}
+[3.536263] (segmentation_cam) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[3.555732] (segmentation_cam) StdoutLine: {'line': b'-- Found CSF: 1.0.0 (/usr/local/share/CSF/cmake)\n'}
+[3.564857] (segmentation_cam) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.604244] (-) TimerEvent: {}
+[3.670688] (segmentation_cam) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[3.704377] (-) TimerEvent: {}
+[3.762685] (segmentation_cam) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.763014] (segmentation_cam) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/mojtaba/ros2_ws/src/segmentation_cam/include\n'}
+[3.763157] (segmentation_cam) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.804516] (-) TimerEvent: {}
+[3.823017] (segmentation_cam) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[3.823260] (segmentation_cam) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[3.831491] (segmentation_cam) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[3.847471] (segmentation_cam) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.855348] (segmentation_cam) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[3.904628] (-) TimerEvent: {}
+[3.917179] (segmentation_cam) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[3.917341] (segmentation_cam) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[3.925663] (segmentation_cam) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.927579] (segmentation_cam) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.992452] (segmentation_cam) StdoutLine: {'line': b'-- Generating done\n'}
+[4.004796] (segmentation_cam) StdoutLine: {'line': b'-- Build files have been written to: /home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam\n'}
+[4.004980] (-) TimerEvent: {}
+[4.027817] (segmentation_cam) CommandEnded: {'returncode': 0}
+[4.028584] (segmentation_cam) JobProgress: {'identifier': 'segmentation_cam', 'progress': 'build'}
+[4.030440] (segmentation_cam) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam', '--', '-j16', '-l16'], 'cwd': '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mojtaba'), ('LC_TIME', 'de_DE.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/mojtaba/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/233/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/opt/onnxruntime/lib:/home/mojtaba/ros2_ws/install/range_data_processing/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/opt/onnxruntime/lib:/home/mojtaba/ros2_ws/install/range_data_processing/lib:'), ('HOME', '/home/mojtaba'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/mojtaba/ros2_ws/src'), ('TERM_PROGRAM_VERSION', '1.115.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/233/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/mojtaba/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/233/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'de_DE.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/233/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1545'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/mojtaba/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'mojtaba'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'mojtaba'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/mojtaba/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mojtaba-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR:@/tmp/.ICE-unix/1514,unix/mojtaba-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR:/tmp/.ICE-unix/1514'), ('GTK_EXE_PREFIX', '/snap/code/233/usr'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'de_DE.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/84544312_c294_42ec_a31b_e8a9d348ffc8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/233/usr/lib/locale'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'de_DE.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/mojtaba/snap/code/233/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c005b870fd.sock'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/mojtaba/snap/code/233/.local/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '110'), ('AMENT_PREFIX_PATH', '/home/mojtaba/ros2_ws/install/segmentation_cam:/home/mojtaba/ros2_ws/install/oop:/home/mojtaba/ros2_ws/install/CSF_RANSAC:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'de_DE.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'de_DE.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'de_DE.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/home/mojtaba/snap/code/233/.local/share:/home/mojtaba/snap/code/233:/snap/code/233/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'de_DE.UTF-8'), ('LC_PAPER', 'de_DE.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mojtaba/ros2_ws/install/segmentation_cam:/home/mojtaba/ros2_ws/install/oop:/home/mojtaba/ros2_ws/install/CSF_RANSAC:/opt/ros/humble')]), 'shell': False}
+[4.094729] (segmentation_cam) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ground_segmentation_node.dir/src/ground_segmentation_node.cpp.o\x1b[0m\n'}
+[4.105120] (-) TimerEvent: {}
+[4.205413] (-) TimerEvent: {}
+[4.305806] (-) TimerEvent: {}
+[4.406140] (-) TimerEvent: {}
+[4.506484] (-) TimerEvent: {}
+[4.606845] (-) TimerEvent: {}
+[4.707243] (-) TimerEvent: {}
+[4.807710] (-) TimerEvent: {}
+[4.908091] (-) TimerEvent: {}
+[5.008454] (-) TimerEvent: {}
+[5.108766] (-) TimerEvent: {}
+[5.209059] (-) TimerEvent: {}
+[5.309388] (-) TimerEvent: {}
+[5.409775] (-) TimerEvent: {}
+[5.510102] (-) TimerEvent: {}
+[5.610434] (-) TimerEvent: {}
+[5.710707] (-) TimerEvent: {}
+[5.811073] (-) TimerEvent: {}
+[5.911469] (-) TimerEvent: {}
+[6.011757] (-) TimerEvent: {}
+[6.112023] (-) TimerEvent: {}
+[6.212368] (-) TimerEvent: {}
+[6.312724] (-) TimerEvent: {}
+[6.413137] (-) TimerEvent: {}
+[6.513444] (-) TimerEvent: {}
+[6.613752] (-) TimerEvent: {}
+[6.714114] (-) TimerEvent: {}
+[6.814438] (-) TimerEvent: {}
+[6.914756] (-) TimerEvent: {}
+[7.015090] (-) TimerEvent: {}
+[7.115438] (-) TimerEvent: {}
+[7.215810] (-) TimerEvent: {}
+[7.316174] (-) TimerEvent: {}
+[7.416543] (-) TimerEvent: {}
+[7.516960] (-) TimerEvent: {}
+[7.617378] (-) TimerEvent: {}
+[7.717761] (-) TimerEvent: {}
+[7.818137] (-) TimerEvent: {}
+[7.918482] (-) TimerEvent: {}
+[8.018832] (-) TimerEvent: {}
+[8.119136] (-) TimerEvent: {}
+[8.219484] (-) TimerEvent: {}
+[8.319819] (-) TimerEvent: {}
+[8.420178] (-) TimerEvent: {}
+[8.520526] (-) TimerEvent: {}
+[8.620914] (-) TimerEvent: {}
+[8.721350] (-) TimerEvent: {}
+[8.821676] (-) TimerEvent: {}
+[8.922031] (-) TimerEvent: {}
+[9.022439] (-) TimerEvent: {}
+[9.122742] (-) TimerEvent: {}
+[9.223106] (-) TimerEvent: {}
+[9.323447] (-) TimerEvent: {}
+[9.423799] (-) TimerEvent: {}
+[9.524157] (-) TimerEvent: {}
+[9.624520] (-) TimerEvent: {}
+[9.724871] (-) TimerEvent: {}
+[9.825250] (-) TimerEvent: {}
+[9.925594] (-) TimerEvent: {}
+[10.025966] (-) TimerEvent: {}
+[10.126324] (-) TimerEvent: {}
+[10.226673] (-) TimerEvent: {}
+[10.327022] (-) TimerEvent: {}
+[10.427405] (-) TimerEvent: {}
+[10.527760] (-) TimerEvent: {}
+[10.628127] (-) TimerEvent: {}
+[10.728507] (-) TimerEvent: {}
+[10.828858] (-) TimerEvent: {}
+[10.929201] (-) TimerEvent: {}
+[11.029490] (-) TimerEvent: {}
+[11.129835] (-) TimerEvent: {}
+[11.230207] (-) TimerEvent: {}
+[11.330543] (-) TimerEvent: {}
+[11.430888] (-) TimerEvent: {}
+[11.531236] (-) TimerEvent: {}
+[11.631596] (-) TimerEvent: {}
+[11.731953] (-) TimerEvent: {}
+[11.832422] (-) TimerEvent: {}
+[11.932746] (-) TimerEvent: {}
+[12.033110] (-) TimerEvent: {}
+[12.133459] (-) TimerEvent: {}
+[12.233800] (-) TimerEvent: {}
+[12.334124] (-) TimerEvent: {}
+[12.434459] (-) TimerEvent: {}
+[12.534799] (-) TimerEvent: {}
+[12.635176] (-) TimerEvent: {}
+[12.735565] (-) TimerEvent: {}
+[12.835890] (-) TimerEvent: {}
+[12.936252] (-) TimerEvent: {}
+[13.036554] (-) TimerEvent: {}
+[13.136852] (-) TimerEvent: {}
+[13.237142] (-) TimerEvent: {}
+[13.337430] (-) TimerEvent: {}
+[13.437726] (-) TimerEvent: {}
+[13.537987] (-) TimerEvent: {}
+[13.638273] (-) TimerEvent: {}
+[13.738574] (-) TimerEvent: {}
+[13.838863] (-) TimerEvent: {}
+[13.939145] (-) TimerEvent: {}
+[14.039450] (-) TimerEvent: {}
+[14.139760] (-) TimerEvent: {}
+[14.240087] (-) TimerEvent: {}
+[14.340392] (-) TimerEvent: {}
+[14.440704] (-) TimerEvent: {}
+[14.541036] (-) TimerEvent: {}
+[14.641345] (-) TimerEvent: {}
+[14.687152] (segmentation_cam) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable ground_segmentation_node\x1b[0m\n'}
+[14.741481] (-) TimerEvent: {}
+[14.841844] (-) TimerEvent: {}
+[14.942133] (-) TimerEvent: {}
+[15.042465] (-) TimerEvent: {}
+[15.142912] (-) TimerEvent: {}
+[15.243353] (-) TimerEvent: {}
+[15.343855] (-) TimerEvent: {}
+[15.444397] (-) TimerEvent: {}
+[15.544836] (-) TimerEvent: {}
+[15.645271] (-) TimerEvent: {}
+[15.745675] (-) TimerEvent: {}
+[15.845987] (-) TimerEvent: {}
+[15.946279] (-) TimerEvent: {}
+[16.046557] (-) TimerEvent: {}
+[16.146825] (-) TimerEvent: {}
+[16.247114] (-) TimerEvent: {}
+[16.311490] (segmentation_cam) StdoutLine: {'line': b'[100%] Built target ground_segmentation_node\n'}
+[16.325201] (segmentation_cam) CommandEnded: {'returncode': 0}
+[16.326138] (segmentation_cam) JobProgress: {'identifier': 'segmentation_cam', 'progress': 'install'}
+[16.338883] (segmentation_cam) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam'], 'cwd': '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mojtaba'), ('LC_TIME', 'de_DE.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/mojtaba/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/233/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/opt/onnxruntime/lib:/home/mojtaba/ros2_ws/install/range_data_processing/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/opt/onnxruntime/lib:/home/mojtaba/ros2_ws/install/range_data_processing/lib:'), ('HOME', '/home/mojtaba'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/mojtaba/ros2_ws/src'), ('TERM_PROGRAM_VERSION', '1.115.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/233/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/mojtaba/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/233/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'de_DE.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/233/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1545'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/mojtaba/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'mojtaba'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'mojtaba'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/mojtaba/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mojtaba-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR:@/tmp/.ICE-unix/1514,unix/mojtaba-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR:/tmp/.ICE-unix/1514'), ('GTK_EXE_PREFIX', '/snap/code/233/usr'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'de_DE.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/84544312_c294_42ec_a31b_e8a9d348ffc8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/233/usr/lib/locale'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'de_DE.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/mojtaba/snap/code/233/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c005b870fd.sock'), ('GNOME_TERMINAL_SERVICE', ':1.109'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/mojtaba/snap/code/233/.local/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '110'), ('AMENT_PREFIX_PATH', '/home/mojtaba/ros2_ws/install/segmentation_cam:/home/mojtaba/ros2_ws/install/oop:/home/mojtaba/ros2_ws/install/CSF_RANSAC:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'de_DE.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'de_DE.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'de_DE.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/home/mojtaba/snap/code/233/.local/share:/home/mojtaba/snap/code/233:/snap/code/233/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'de_DE.UTF-8'), ('LC_PAPER', 'de_DE.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mojtaba/ros2_ws/install/segmentation_cam:/home/mojtaba/ros2_ws/install/oop:/home/mojtaba/ros2_ws/install/CSF_RANSAC:/opt/ros/humble')]), 'shell': False}
+[16.347083] (segmentation_cam) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[16.347385] (-) TimerEvent: {}
+[16.347532] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/lib/segmentation_cam/ground_segmentation_node\n'}
+[16.351543] (segmentation_cam) StdoutLine: {'line': b'-- Set runtime path of "/home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/lib/segmentation_cam/ground_segmentation_node" to ""\n'}
+[16.351816] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/package_run_dependencies/segmentation_cam\n'}
+[16.351990] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/parent_prefix_path/segmentation_cam\n'}
+[16.352141] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/ament_prefix_path.sh\n'}
+[16.352253] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/ament_prefix_path.dsv\n'}
+[16.352383] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/path.sh\n'}
+[16.352512] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/environment/path.dsv\n'}
+[16.352683] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.bash\n'}
+[16.352861] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.sh\n'}
+[16.353030] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.zsh\n'}
+[16.353230] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/local_setup.dsv\n'}
+[16.353450] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/package.dsv\n'}
+[16.353733] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/ament_index/resource_index/packages/segmentation_cam\n'}
+[16.353951] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/cmake/segmentation_camConfig.cmake\n'}
+[16.354128] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/cmake/segmentation_camConfig-version.cmake\n'}
+[16.354327] (segmentation_cam) StdoutLine: {'line': b'-- Installing: /home/mojtaba/ros2_ws/src/segmentation_cam/install/segmentation_cam/share/segmentation_cam/package.xml\n'}
+[16.356494] (segmentation_cam) CommandEnded: {'returncode': 0}
+[16.373258] (segmentation_cam) JobEnded: {'identifier': 'segmentation_cam', 'rc': 0}
+[16.374087] (-) EventReactorShutdown: {}

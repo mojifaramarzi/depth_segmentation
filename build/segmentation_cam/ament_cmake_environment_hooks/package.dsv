@@ -1,0 +1,4 @@
+source;share/segmentation_cam/local_setup.bash
+source;share/segmentation_cam/local_setup.dsv
+source;share/segmentation_cam/local_setup.sh
+source;share/segmentation_cam/local_setup.zsh

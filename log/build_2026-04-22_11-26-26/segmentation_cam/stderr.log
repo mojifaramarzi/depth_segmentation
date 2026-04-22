@@ -1,0 +1,47 @@
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:1[m[K:
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:[m[K In member function ‘[01m[Kvoid CSFGroundSegmentationNode::cloud_callback(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:252:45:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kint64_t[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  252 |             RCLCPP_INFO(this->get_logger(), [01;35m[K"[S2d] Temporal(%d frames): %zu pts"[m[K,
+      |                                             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+  253 |                         [32m[Kthis->get_parameter("temporal_frames").as_int()[m[K, cloud_filtered->size());
+      |                         [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                                      [32m[K|[m[K
+      |                                                                      [32m[Kint64_t {aka long int}[m[K
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:252:62:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  252 |             RCLCPP_INFO(this->get_logger(), "[S2d] Temporal([01;36m[K%d[m[K frames): %zu pts",
+      |                                                             [01;36m[K~^[m[K
+      |                                                              [01;36m[K|[m[K
+      |                                                              [01;36m[Kint[m[K
+      |                                                             [32m[K%ld[m[K
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:271:26:[m[K [01;31m[Kerror: [m[K‘[01m[KKdTree[m[K’ is not a member of ‘[01m[Kpcl::search[m[K’; did you mean ‘[01m[Kpcl::KdTree[m[K’?
+  271 |             pcl::search::[01;31m[KKdTree[m[K<pcl::PointXYZ>::Ptr tree(new pcl::search::KdTree<pcl::PointXYZ>);
+      |                          [01;31m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/pcl-1.12/pcl/kdtree/kdtree_flann.h:43[m[K,
+                 from [01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.12/pcl/kdtree/kdtree.h:54:9:[m[K [01;36m[Knote: [m[K‘[01m[Kpcl::KdTree[m[K’ declared here
+   54 |   class [01;36m[KKdTree[m[K
+      |         [01;36m[K^~~~~~[m[K
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:271:46:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  271 |             pcl::search::KdTree<pcl::PointXYZ[01;31m[K>[m[K::Ptr tree(new pcl::search::KdTree<pcl::PointXYZ>);
+      |                                              [01;31m[K^[m[K
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:271:49:[m[K [01;31m[Kerror: [m[K‘[01m[K::Ptr[m[K’ has not been declared
+  271 |             pcl::search::KdTree<pcl::PointXYZ>::[01;31m[KPtr[m[K tree(new pcl::search::KdTree<pcl::PointXYZ>);
+      |                                                 [01;31m[K^~~[m[K
+[01m[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:278:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktree[m[K’ was not declared in this scope; did you mean ‘[01m[Ktee[m[K’?
+  278 |             mls.setSearchMethod([01;31m[Ktree[m[K);
+      |                                 [01;31m[K^~~~[m[K
+      |                                 [32m[Ktee[m[K
+gmake[2]: *** [CMakeFiles/ground_segmentation_node.dir/build.make:76: CMakeFiles/ground_segmentation_node.dir/src/ground_segmentation_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ground_segmentation_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

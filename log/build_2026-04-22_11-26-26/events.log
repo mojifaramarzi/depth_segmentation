@@ -1,0 +1,130 @@
+[0.000000] (-) TimerEvent: {}
+[0.000231] (segmentation_cam) JobQueued: {'identifier': 'segmentation_cam', 'dependencies': OrderedDict()}
+[0.000283] (segmentation_cam) JobStarted: {'identifier': 'segmentation_cam'}
+[0.009648] (segmentation_cam) JobProgress: {'identifier': 'segmentation_cam', 'progress': 'cmake'}
+[0.010445] (segmentation_cam) JobProgress: {'identifier': 'segmentation_cam', 'progress': 'build'}
+[0.011099] (segmentation_cam) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam', '--', '-j16', '-l16'], 'cwd': '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mojtaba'), ('LC_TIME', 'de_DE.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/mojtaba/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/233/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/opt/onnxruntime/lib:/home/mojtaba/ros2_ws/install/range_data_processing/lib:/usr/local/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/home/mojtaba/ros2_ws/install/nodes/lib:/opt/onnxruntime/lib:/home/mojtaba/ros2_ws/install/range_data_processing/lib:'), ('HOME', '/home/mojtaba'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/mojtaba/ros2_ws/src'), ('TERM_PROGRAM_VERSION', '1.115.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/233/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/mojtaba/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/233/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'de_DE.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/233/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1552'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/mojtaba/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'mojtaba'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'mojtaba'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '1'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/mojtaba/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mojtaba-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR:@/tmp/.ICE-unix/1523,unix/mojtaba-ASUS-TUF-Gaming-A15-FA506NCR-FA506NCR:/tmp/.ICE-unix/1523'), ('GTK_EXE_PREFIX', '/snap/code/233/usr'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'de_DE.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/cff252a7_71d0_4d8a_bcf2_d88ac3ad6a9d'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/233/usr/lib/locale'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'de_DE.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/mojtaba/snap/code/233/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c005b870fd.sock'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/mojtaba/snap/code/233/.local/share/glib-2.0/schemas'), ('ROS_DOMAIN_ID', '110'), ('AMENT_PREFIX_PATH', '/home/mojtaba/ros2_ws/install/segmentation_cam:/home/mojtaba/ros2_ws/install/oop:/home/mojtaba/ros2_ws/install/CSF_RANSAC:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'de_DE.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'de_DE.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'de_DE.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mojtaba/ros2_ws/src/segmentation_cam/build/segmentation_cam'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/home/mojtaba/snap/code/233/.local/share:/home/mojtaba/snap/code/233:/snap/code/233/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'de_DE.UTF-8'), ('LC_PAPER', 'de_DE.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mojtaba/ros2_ws/install/segmentation_cam:/home/mojtaba/ros2_ws/install/oop:/home/mojtaba/ros2_ws/install/CSF_RANSAC:/opt/ros/humble')]), 'shell': False}
+[0.084264] (segmentation_cam) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ground_segmentation_node.dir/src/ground_segmentation_node.cpp.o\x1b[0m\n'}
+[0.099172] (-) TimerEvent: {}
+[0.199553] (-) TimerEvent: {}
+[0.299926] (-) TimerEvent: {}
+[0.400305] (-) TimerEvent: {}
+[0.500579] (-) TimerEvent: {}
+[0.600917] (-) TimerEvent: {}
+[0.701243] (-) TimerEvent: {}
+[0.801621] (-) TimerEvent: {}
+[0.901953] (-) TimerEvent: {}
+[1.002242] (-) TimerEvent: {}
+[1.102500] (-) TimerEvent: {}
+[1.202798] (-) TimerEvent: {}
+[1.303120] (-) TimerEvent: {}
+[1.403434] (-) TimerEvent: {}
+[1.503739] (-) TimerEvent: {}
+[1.604046] (-) TimerEvent: {}
+[1.704439] (-) TimerEvent: {}
+[1.804779] (-) TimerEvent: {}
+[1.905123] (-) TimerEvent: {}
+[2.005402] (-) TimerEvent: {}
+[2.105730] (-) TimerEvent: {}
+[2.206084] (-) TimerEvent: {}
+[2.306432] (-) TimerEvent: {}
+[2.406849] (-) TimerEvent: {}
+[2.507218] (-) TimerEvent: {}
+[2.607963] (-) TimerEvent: {}
+[2.708319] (-) TimerEvent: {}
+[2.808640] (-) TimerEvent: {}
+[2.909016] (-) TimerEvent: {}
+[3.009489] (-) TimerEvent: {}
+[3.109971] (-) TimerEvent: {}
+[3.210333] (-) TimerEvent: {}
+[3.310740] (-) TimerEvent: {}
+[3.411126] (-) TimerEvent: {}
+[3.511474] (-) TimerEvent: {}
+[3.611800] (-) TimerEvent: {}
+[3.712202] (-) TimerEvent: {}
+[3.812513] (-) TimerEvent: {}
+[3.912825] (-) TimerEvent: {}
+[4.013160] (-) TimerEvent: {}
+[4.113504] (-) TimerEvent: {}
+[4.213752] (-) TimerEvent: {}
+[4.314030] (-) TimerEvent: {}
+[4.414286] (-) TimerEvent: {}
+[4.514623] (-) TimerEvent: {}
+[4.614949] (-) TimerEvent: {}
+[4.684813] (segmentation_cam) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.685104] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.685231] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.685340] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.685433] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.685509] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.685553] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.685594] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.685635] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.685677] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.685737] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.685791] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:1\x1b[m\x1b[K:\n'}
+[4.685836] (segmentation_cam) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid CSFGroundSegmentationNode::cloud_callback(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.685889] (segmentation_cam) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:252:45:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.685946] (segmentation_cam) StderrLine: {'line': b'  252 |             RCLCPP_INFO(this->get_logger(), \x1b[01;35m\x1b[K"[S2d] Temporal(%d frames): %zu pts"\x1b[m\x1b[K,\n'}
+[4.685989] (segmentation_cam) StderrLine: {'line': b'      |                                             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.686093] (segmentation_cam) StderrLine: {'line': b'  253 |                         \x1b[32m\x1b[Kthis->get_parameter("temporal_frames").as_int()\x1b[m\x1b[K, cloud_filtered->size());\n'}
+[4.686147] (segmentation_cam) StderrLine: {'line': b'      |                         \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.686187] (segmentation_cam) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[4.686225] (segmentation_cam) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[Kint64_t {aka long int}\x1b[m\x1b[K\n'}
+[4.686265] (segmentation_cam) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:252:62:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[4.686305] (segmentation_cam) StderrLine: {'line': b'  252 |             RCLCPP_INFO(this->get_logger(), "[S2d] Temporal(\x1b[01;36m\x1b[K%d\x1b[m\x1b[K frames): %zu pts",\n'}
+[4.686345] (segmentation_cam) StderrLine: {'line': b'      |                                                             \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[4.686383] (segmentation_cam) StderrLine: {'line': b'      |                                                              \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[4.686422] (segmentation_cam) StderrLine: {'line': b'      |                                                              \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[4.686460] (segmentation_cam) StderrLine: {'line': b'      |                                                             \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[4.686516] (segmentation_cam) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:271:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKdTree\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kpcl::search\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[Kpcl::KdTree\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.686571] (segmentation_cam) StderrLine: {'line': b'  271 |             pcl::search::\x1b[01;31m\x1b[KKdTree\x1b[m\x1b[K<pcl::PointXYZ>::Ptr tree(new pcl::search::KdTree<pcl::PointXYZ>);\n'}
+[4.686613] (segmentation_cam) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.686659] (segmentation_cam) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.12/pcl/kdtree/kdtree_flann.h:43\x1b[m\x1b[K,\n'}
+[4.686719] (segmentation_cam) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:12\x1b[m\x1b[K:\n'}
+[4.686761] (segmentation_cam) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.12/pcl/kdtree/kdtree.h:54:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpcl::KdTree\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[4.686799] (segmentation_cam) StderrLine: {'line': b'   54 |   class \x1b[01;36m\x1b[KKdTree\x1b[m\x1b[K\n'}
+[4.686837] (segmentation_cam) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.686874] (segmentation_cam) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:271:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K>\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.686940] (segmentation_cam) StderrLine: {'line': b'  271 |             pcl::search::KdTree<pcl::PointXYZ\x1b[01;31m\x1b[K>\x1b[m\x1b[K::Ptr tree(new pcl::search::KdTree<pcl::PointXYZ>);\n'}
+[4.686985] (segmentation_cam) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.690578] (segmentation_cam) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:271:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K::Ptr\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[4.690798] (segmentation_cam) StderrLine: {'line': b'  271 |             pcl::search::KdTree<pcl::PointXYZ>::\x1b[01;31m\x1b[KPtr\x1b[m\x1b[K tree(new pcl::search::KdTree<pcl::PointXYZ>);\n'}
+[4.690871] (segmentation_cam) StderrLine: {'line': b'      |                                                 \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.702050] (segmentation_cam) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mojtaba/ros2_ws/src/segmentation_cam/src/ground_segmentation_node.cpp:278:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktree\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ktee\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.702438] (segmentation_cam) StderrLine: {'line': b'  278 |             mls.setSearchMethod(\x1b[01;31m\x1b[Ktree\x1b[m\x1b[K);\n'}
+[4.702680] (segmentation_cam) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.702901] (segmentation_cam) StderrLine: {'line': b'      |                                 \x1b[32m\x1b[Ktee\x1b[m\x1b[K\n'}
+[4.715091] (-) TimerEvent: {}
+[4.815445] (-) TimerEvent: {}
+[4.915729] (-) TimerEvent: {}
+[5.016024] (-) TimerEvent: {}
+[5.116325] (-) TimerEvent: {}
+[5.216598] (-) TimerEvent: {}
+[5.316904] (-) TimerEvent: {}
+[5.417277] (-) TimerEvent: {}
+[5.517713] (-) TimerEvent: {}
+[5.618148] (-) TimerEvent: {}
+[5.718532] (-) TimerEvent: {}
+[5.818905] (-) TimerEvent: {}
+[5.919287] (-) TimerEvent: {}
+[6.019562] (-) TimerEvent: {}
+[6.119855] (-) TimerEvent: {}
+[6.220129] (-) TimerEvent: {}
+[6.320466] (-) TimerEvent: {}
+[6.420812] (-) TimerEvent: {}
+[6.521144] (-) TimerEvent: {}
+[6.621459] (-) TimerEvent: {}
+[6.721803] (-) TimerEvent: {}
+[6.822108] (-) TimerEvent: {}
+[6.922368] (-) TimerEvent: {}
+[7.022666] (-) TimerEvent: {}
+[7.122954] (-) TimerEvent: {}
+[7.223258] (-) TimerEvent: {}
+[7.319436] (segmentation_cam) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ground_segmentation_node.dir/build.make:76: CMakeFiles/ground_segmentation_node.dir/src/ground_segmentation_node.cpp.o] Error 1\n'}
+[7.319776] (segmentation_cam) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ground_segmentation_node.dir/all] Error 2\n'}
+[7.320127] (segmentation_cam) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[7.323453] (segmentation_cam) CommandEnded: {'returncode': 2}
+[7.324031] (-) TimerEvent: {}
+[7.331793] (segmentation_cam) JobEnded: {'identifier': 'segmentation_cam', 'rc': 2}
+[7.342279] (-) EventReactorShutdown: {}
