@@ -16,6 +16,10 @@ find_package(pcl_conversions REQUIRED)
 find_package(pcl_ros REQUIRED)
 find_package(visualization_msgs REQUIRED)
 find_package(CSF REQUIRED)
+find_package(tf2 REQUIRED)
+find_package(tf2_ros REQUIRED)
+find_package(tf2_sensor_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
 
 find_package(tf2_ros REQUIRED)
 find_package(geometry_msgs REQUIRED)
@@ -32,7 +36,10 @@ add_definitions(${PCL_DEFINITIONS})
 
 
 add_executable(ground_segmentation_node src/ground_segmentation_node.cpp)
-ament_target_dependencies(ground_segmentation_node rclcpp sensor_msgs pcl_conversions CSF)
+ament_target_dependencies(ground_segmentation_node rclcpp sensor_msgs pcl_conversions CSF   tf2
+  tf2_ros
+  tf2_sensor_msgs
+  geometry_msgs)
 target_link_libraries(ground_segmentation_node CSF)
 
 # =========================
